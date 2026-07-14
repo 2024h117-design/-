@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSV Compass | 기업 사회적 책임 진단</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 첫 화면 -->
+    <section id="start-screen" class="screen active">
+
+        <h1>CSV Compass</h1>
+
+        <h2>
+            기업 사회적 책임 전략 진단 시스템
+        </h2>
+
+        <p class="intro">
+            기업은 이윤과 사회적 가치를<br>
+            어떻게 연결하고 있을까요?
+        </p>
+
+
+        <p class="description">
+            프리드먼의 주주 자본주의,
+            캐롤의 CSR,
+            포터의 CSV 이론을 기반으로<br>
+            기업의 사회적 책임 전략을 분석합니다.
+        </p>
+
+
+        <button onclick="startTest()">
+            진단 시작하기
+        </button>
+
+    </section>
+
+
+
+    <!-- 질문 화면 -->
+
+    <section id="quiz-screen" class="screen">
+
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <p id="question-number">
+            질문 1 / 6
+        </p>
+
+
+        <h2 id="question">
+            질문 내용
+        </h2>
+
+
+        <div id="answers">
+
+            <button onclick="selectAnswer(1)">
+                전혀 아니다
+            </button>
+
+            <button onclick="selectAnswer(2)">
+                아니다
+            </button>
+
+            <button onclick="selectAnswer(3)">
+                보통이다
+            </button>
+
+            <button onclick="selectAnswer(4)">
+                그렇다
+            </button>
+
+            <button onclick="selectAnswer(5)">
+                매우 그렇다
+            </button>
+
+        </div>
+
+
+        <button id="next-btn" onclick="nextQuestion()" disabled>
+            다음
+        </button>
+
+
+    </section>
+
+
+
+    <!-- 결과 화면 -->
+
+    <section id="result-screen" class="screen">
+
+
+        <h1>
+            진단 결과
+        </h1>
+
+
+        <div class="result-card">
+
+            <h2 id="result-type">
+                CSV 중심형
+            </h2>
+
+
+            <h3>
+                점수 :
+                <span id="score">
+                    0
+                </span>
+                점
+            </h3>
+
+
+            <p id="result-description">
+                결과 설명
+            </p>
+
+        </div>
+
+
+
+        <div class="chart-box">
+
+            <h3>
+                기업 가치 분석
+            </h3>
+
+
+            <div class="bar">
+                사회문제 정의
+                <span id="problem-bar"></span>
+            </div>
+
+
+            <div class="bar">
+                사업 연계성
+                <span id="business-bar"></span>
+            </div>
+
+
+            <div class="bar">
+                지속가능성
+                <span id="sustain-bar"></span>
+            </div>
+
+
+            <div class="bar">
+                사회성과 측정
+                <span id="social-bar"></span>
+            </div>
+
+
+        </div>
+
+
+
+        <div class="recommend">
+
+            <h3>
+                개선 방향
+            </h3>
+
+            <p id="recommendation">
+                
+            </p>
+
+        </div>
+
+
+        <button onclick="location.reload()">
+            다시 진단하기
+        </button>
+
+
+    </section>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
